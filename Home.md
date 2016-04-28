@@ -1,4 +1,4 @@
 Welcome to the bootpress-media wiki!
 
-![my image](my_image.png)
+![bootpress-media](http://bootpress.co/media/wp-content/themes/bootpress-media/screenshot.png)
 
